@@ -1,5 +1,3 @@
-from IPython.display import HTML, display
-
 html_code = """
 <!DOCTYPE html>
 <html lang="es">
