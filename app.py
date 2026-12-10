@@ -13,8 +13,8 @@ html_code = r"""
 <meta charset="UTF-8" />
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script>
-  const EMAILJS_PUBLIC_KEY = "JZmWccvO7or40RH-Y";
-  const EMAILJS_SERVICE_ID = "service_i42redu";
+  const EMAILJS_PUBLIC_KEY = "zdguhimtzajnzpvk";
+  const EMAILJS_SERVICE_ID = "service_e9y15vq";
   const EMAILJS_TEMPLATE_ID = "template_7mkdxqj";
 
   emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
